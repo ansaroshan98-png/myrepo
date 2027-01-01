@@ -1,0 +1,2 @@
+Hello! Welcome to my C programming repository.
+This program demonstrates how to read a text file character by character.
